@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/AI-Friendship/static/css/main.73be25a1.css",
+    "main.js": "/AI-Friendship/static/js/main.1ba125a0.js",
+    "static/media/lisa-cartoon.png": "/AI-Friendship/static/media/lisa-cartoon.b6a180c7067d50ee9e1b.png",
+    "static/media/sarah-cartoon.png": "/AI-Friendship/static/media/sarah-cartoon.950fa52d122608f7d80d.png",
+    "static/media/emma-avatar.png": "/AI-Friendship/static/media/emma-avatar.b3d67c2e55613f3b5665.png",
+    "static/media/wellness-demo.png": "/AI-Friendship/static/media/wellness-demo.c6fcd7c819aaeb34b428.png",
+    "static/media/mike-cartoon.png": "/AI-Friendship/static/media/mike-cartoon.4ee654c3a209793e703c.png",
+    "static/media/chat-interface.png": "/AI-Friendship/static/media/chat-interface.af506b6b834bf5af3f61.png",
+    "static/media/hero-demo.png": "/AI-Friendship/static/media/hero-demo.aceffd48d11919a95a28.png",
+    "static/media/alex-avatar.png": "/AI-Friendship/static/media/alex-avatar.c6223318fc9d7440e588.png",
+    "index.html": "/AI-Friendship/index.html",
+    "main.73be25a1.css.map": "/AI-Friendship/static/css/main.73be25a1.css.map",
+    "main.1ba125a0.js.map": "/AI-Friendship/static/js/main.1ba125a0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.73be25a1.css",
+    "static/js/main.1ba125a0.js"
+  ]
+}

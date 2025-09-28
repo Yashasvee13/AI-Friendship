@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom CSS Variables */
+:root {
+  --color-coral: #FFB758;
+  --color-light-blue: #A4DADD;
+  --color-soft-yellow: #FFF7DC;
+  --color-pale-green: #B8E6B8;
+  --color-soft-pink: #F19CBB;
+  --color-cream: #FDF6EE;
+}
+
+/* Custom Components */
+.btn-primary {
+  @apply bg-gradient-to-r from-orange-400 to-pink-400 text-white px-6 py-3 rounded-full font-semibold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105;
+}
+.btn-secondary {
+  @apply bg-white text-gray-700 px-6 py-3 rounded-full font-semibold border-2 border-gray-200 hover:border-orange-400 hover:text-orange-600 transition-all duration-300;
+}
+.btn-outline {
+  @apply border-2 border-orange-400 text-orange-600 px-6 py-3 rounded-full font-semibold hover:bg-orange-400 hover:text-white transition-all duration-300;
+}
+.chat-bubble {
+  @apply max-w-xs lg:max-w-md px-4 py-2 rounded-2xl shadow-sm;
+}
+.chat-bubble-user {
+  @apply bg-gradient-to-r from-blue-500 to-blue-600 text-white ml-auto;
+}
+.chat-bubble-ai {
+  @apply bg-white text-gray-800 mr-auto border border-gray-200;
+}
+.friend-card {
+  @apply bg-white rounded-2xl p-6 shadow-sm hover:shadow-md transition-all duration-300 border border-gray-100;
+}
+.mood-button {
+  @apply flex flex-col items-center p-4 rounded-xl border-2 border-transparent hover:border-orange-300 hover:bg-orange-50 transition-all duration-300 cursor-pointer;
+}
+.mood-button.selected {
+  @apply border-orange-400 bg-orange-100;
+}
+.premium-glow {
+  @apply ring-2 ring-yellow-400 ring-opacity-75 shadow-xl;
+}
+.limit-warning {
+  @apply bg-gradient-to-r from-yellow-100 to-orange-100 border border-yellow-300 text-yellow-800;
+}
+.limit-reached {
+  @apply bg-gradient-to-r from-red-100 to-pink-100 border border-red-300 text-red-800;
+}
+
+/* Animations */
+.fade-in {
+  animation: fadeIn 0.5s ease-in;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.pulse-soft {
+  animation: pulseSoft 2s infinite;
+}
+@keyframes pulseSoft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.8; }
+}
+
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #a1a1a1;
+}
